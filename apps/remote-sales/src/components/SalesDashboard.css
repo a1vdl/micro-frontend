@@ -1,0 +1,31 @@
+.sales-db {
+  padding: 20px;
+  border: 2px dashed #10b981;
+  border-radius: 8px;
+  background-color: #ecfdf5;
+}
+.sales-head {
+  color: #047857;
+  margin-top: 0;
+}
+.sales-message {
+  color: #065f46;
+}
+
+.dboard {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.dboard-item {
+  padding: 1rem;
+  background: white;
+  border-radius: 4px;
+  flex: 1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.sales-number {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
